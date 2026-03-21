@@ -1,6 +1,6 @@
 <h1 align="center">Olá 👋, eu sou Paulo Cavalheiro</h1>
 
-<h3 align="center">Engenheiro da Computação | IA & Automação | RPA Specialist</h3>
+<h3 align="center">Engenheiro da Computação | IA, Automação & Machine Learning</h3>
 
 ---
 
@@ -8,8 +8,10 @@
 
 🎓 Engenheiro da Computação  
 📚 Pós-graduando em Inteligência Artificial e Negócios  
-🤖 Especialista em RPA  
+🤖 Especialista em RPA (Robotic Process Automation)  
 🧠 Foco em IA, Machine Learning e Desenvolvimento de Sistemas  
+
+💡 Apaixonado por tecnologia e por criar soluções inteligentes que geram impacto real nos negócios.
 
 ---
 
@@ -19,6 +21,7 @@
 📊 Machine Learning  
 🔁 Automação de Processos (RPA)  
 💻 Desenvolvimento de Sistemas  
+📈 Soluções de tecnologia para negócios  
 
 ---
 
@@ -53,17 +56,18 @@
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=zahardopy&show_icons=true&theme=radical" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zahardopy&layout=compact&theme=radical" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Zahardo&show_icons=true&theme=tokyonight" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zahardo&layout=compact&theme=tokyonight" />
 </div>
 
 ---
 
-## 📫 Contato
+## 🌐 Contato
 
-- 💼 LinkedIn: (coloque aqui)
-- 📧 Email: zahardopy@gmail.com
+- 💼 LinkedIn: [Paulo Cavalheiro](https://www.linkedin.com/in/paulovitorcavalheirorodrigues)
+- 🌐 Website: https://pantheonsistemas.com.br
+- 📧 Email: contato@pantheonsistemas.com.br
 
 ---
 
-⭐ Sempre aberto a projetos de IA, automação e tecnologia!
+⭐ Sempre aberto a projetos de IA, automação e desenvolvimento de sistemas!
