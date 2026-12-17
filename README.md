@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="O que eu construo: IA & Machine Learning, Automação (RPA), Sistemas e Tecnologia para negócios. Ferramentas: Python, TypeScript, JavaScript, PyTorch, TensorFlow, scikit-learn, Pandas, UiPath, Automation Anywhere, Power Automate, Docker, Node.js e Git.">
+  <img src="assets/stack.svg" width="100%" alt="Stack & atuação: IA & Machine Learning, Automação (RPA), Sistemas e Tecnologia para negócios. Ferramentas: Python, TypeScript, JavaScript, PyTorch, TensorFlow, scikit-learn, Pandas, UiPath, Automation Anywhere, Power Automate, Docker, Node.js e Git.">
 </p>
 
 <p align="center">
