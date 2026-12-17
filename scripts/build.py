@@ -13,7 +13,6 @@ from pathlib import Path
 import cards
 import contrib3d
 import header
-import stack
 
 ROOT = Path(__file__).resolve().parent.parent
 STATS = ROOT / "data" / "stats.json"
@@ -39,7 +38,6 @@ def main() -> int:
         "header.svg": header.render(stats),
         "atividade.svg": contrib3d.render(stats),
         "numeros.svg": cards.render_bento(stats),
-        "stack.svg": stack.render(stats),
         **{name: cards.render_button(label) for name, label in BUTTONS.items()},
     }
     ASSETS.mkdir(exist_ok=True)
