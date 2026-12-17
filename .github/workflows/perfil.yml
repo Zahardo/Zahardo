@@ -1,0 +1,52 @@
+# Recoleta os números da conta e redesenha os SVGs do perfil todo dia.
+#
+# Precisa do secret PROFILE_TOKEN: um token pessoal fine-grained com acesso
+# a "All repositories" e permissão só de leitura em Contents e Metadata.
+# Sem ele, a coleta é pulada e os SVGs são redesenhados com o stats.json atual.
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 06:17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Coletar dados
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python scripts/collect.py
+
+      - name: Gerar SVGs
+        run: python scripts/build.py
+
+      - name: Publicar se algo mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data assets
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git commit -m "chore: atualizar SVGs do perfil"
+          git push

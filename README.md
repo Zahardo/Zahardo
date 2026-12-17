@@ -1,73 +1,29 @@
-<h1 align="center">Olá 👋, eu sou Paulo Cavalheiro</h1>
+<!-- Os SVGs em assets/ são gerados por scripts/build.py. Não edite à mão. -->
 
-<h3 align="center">Engenheiro da Computação | IA, Automação & Machine Learning</h3>
-
----
-
-## 🚀 Sobre mim
-
-🎓 Engenheiro da Computação  
-📚 Pós-graduando em Inteligência Artificial e Negócios  
-🤖 Especialista em RPA (Robotic Process Automation)  
-🧠 Foco em IA, Machine Learning e Desenvolvimento de Sistemas  
-
-💡 Apaixonado por tecnologia e por criar soluções inteligentes que geram impacto real nos negócios.
-
----
-
-## 🧠 Áreas de atuação
-
-🤖 Inteligência Artificial  
-📊 Machine Learning  
-🔁 Automação de Processos (RPA)  
-💻 Desenvolvimento de Sistemas  
-📈 Soluções de tecnologia para negócios  
-
----
-
-## 🛠️ Tecnologias & Ferramentas
-
-### 💻 Linguagens
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Paulo Cavalheiro — Engenharia da Computação, IA & Automação. Crio soluções inteligentes com IA, automação e sistemas que geram impacto real nos negócios.">
 </p>
 
-### 🤖 IA & Data
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="O que eu construo: IA & Machine Learning, Automação (RPA), Sistemas e Tecnologia para negócios. Ferramentas: Python, TypeScript, JavaScript, PyTorch, TensorFlow, scikit-learn, Pandas, UiPath, Automation Anywhere, Power Automate, Docker, Node.js e Git.">
 </p>
 
-### ⚙️ Automação (RPA)
-<p>
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Automation%20Anywhere-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate"/>
+<p align="center">
+  <img src="assets/atividade.svg" width="100%" alt="Calendário de commits dos últimos 12 meses em 3D, somando todos os repositórios e branches.">
 </p>
 
-### 🧰 Ferramentas
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,nodejs" />
+<p align="center">
+  <img src="assets/numeros.svg" width="100%" alt="Números da conta e distribuição de linguagens.">
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/paulovitorcavalheirorodrigues"><img src="assets/btn-linkedin.svg" height="50" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://pantheonsistemas.com.br"><img src="assets/btn-site.svg" height="50" alt="Pantheon Sistemas"></a>
+  &nbsp;
+  <a href="mailto:contato@pantheonsistemas.com.br"><img src="assets/btn-email.svg" height="50" alt="Enviar e-mail"></a>
+</p>
 
-## 📊 Estatísticas
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Zahardo&show_icons=true&theme=tokyonight" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zahardo&layout=compact&theme=tokyonight" />
-</div>
-
----
-
-## 🌐 Contato
-
-- 💼 LinkedIn: [Paulo Cavalheiro](https://www.linkedin.com/in/paulovitorcavalheirorodrigues)
-- 🌐 Website: https://pantheonsistemas.com.br
-- 📧 Email: contato@pantheonsistemas.com.br
-
----
-
-⭐ Sempre aberto a projetos de IA, automação e desenvolvimento de sistemas!
+<p align="center">
+  <sub>⚙️ Todo o visual é gerado por scripts em Python: header animado, cards e o gráfico de contribuições em 3D são SVGs desenhados em código e redesenhados todo dia pelo GitHub Actions.</sub>
+</p>

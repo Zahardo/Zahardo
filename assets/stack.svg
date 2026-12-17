@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="399" viewBox="0 0 1200 399" fill="none" role="img"><title>Áreas de atuação e ferramentas</title><style>
+.d{font-family:'Segoe UI Variable Display','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Ubuntu','Noto Sans',sans-serif}
+.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Cascadia Mono',ui-monospace,Menlo,Consolas,monospace}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+.up{animation:up 900ms cubic-bezier(0.32,0.72,0,1) backwards}
+.fade{animation:fade 1400ms cubic-bezier(0.32,0.72,0,1) backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<linearGradient id="st-rim" x1="0" y1="0" x2="0" y2="399" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#fff" stop-opacity=".18"/>
+  <stop offset=".3" stop-color="#fff" stop-opacity=".05"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".03"/>
+</linearGradient>
+<linearGradient id="st-sheen" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".28"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient></defs>
+
+<rect x="0.5" y="0.5" width="1199" height="398" rx="28" fill="#fff" fill-opacity=".025" stroke="rgba(255,255,255,0.08)"/>
+<rect x="7" y="7" width="1186" height="385" rx="21" fill="#0C0C10"/>
+<rect x="7.5" y="7.5" width="1185" height="384" rx="20.5" stroke="url(#st-rim)"/>
+<rect x="28" y="7" width="1144" height="1" fill="url(#st-sheen)" opacity=".8"/>
+
+<g class="up" style="animation-delay:0ms">
+  <rect x="44.5" y="44.5" width="181.5" height="23" rx="11.5" fill="#fff" fill-opacity=".04" stroke="rgba(255,255,255,0.14)"/>
+  <circle cx="58" cy="56" r="5.5" fill="#34D399" opacity=".2" style="animation:pulse 2.8s cubic-bezier(0.45,0.05,0.25,1) infinite"/><circle cx="58" cy="56" r="2.4" fill="#34D399"/>
+  <text x="71" y="59.6" class="m" font-size="10.5" letter-spacing="2.1" fill="#B9B9C3">O QUE EU CONSTRUO</text>
+</g>
+
+<g class="up" style="animation-delay:150ms">
+  <rect x="44.5" y="84.5" width="266.5" height="161" rx="18" fill="#fff" fill-opacity=".022" stroke="#fff" stroke-opacity=".06"/>
+  <circle cx="74.0" cy="118" r="21" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".1"/>
+  <g stroke="#F4F4F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="66.0" cy="112" r="2.2"/><circle cx="66.0" cy="124" r="2.2"/><circle cx="82.0" cy="118" r="2.2"/><circle cx="74.0" cy="109" r="1.6"/><circle cx="74.0" cy="127" r="1.6"/><path d="M68.0 113L80.0 117.4M68.0 123L80.0 118.6M66.0 114.2V121.8M75.4 110L81.0 116.2M75.4 126L81.0 119.8"/></g>
+  <text x="66.0" y="178" class="d" font-size="18" font-weight="600" letter-spacing="-.3" fill="#F4F4F6">IA &amp; Machine Learning</text>
+  <text x="66.0" y="203" class="d" font-size="14" fill="#7C7C88">Modelos e IA aplicada a</text>
+  <text x="66.0" y="223" class="d" font-size="14" fill="#7C7C88">problemas reais de negócio.</text>
+</g>
+<g class="up" style="animation-delay:240ms">
+  <rect x="326.0" y="84.5" width="266.5" height="161" rx="18" fill="#fff" fill-opacity=".022" stroke="#fff" stroke-opacity=".06"/>
+  <circle cx="355.5" cy="118" r="21" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".1"/>
+  <g stroke="#F4F4F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M363.5 118a8 8 0 0 1-13.7 5.6M347.5 118a8 8 0 0 1 13.7-5.6"/><path d="M361.5 108.5V112.8H357.2M349.5 127.5V123.2H353.8"/><circle cx="355.5" cy="118" r="2"/></g>
+  <text x="347.5" y="178" class="d" font-size="18" font-weight="600" letter-spacing="-.3" fill="#F4F4F6">Automação (RPA)</text>
+  <text x="347.5" y="203" class="d" font-size="14" fill="#7C7C88">Robôs que assumem o</text>
+  <text x="347.5" y="223" class="d" font-size="14" fill="#7C7C88">trabalho repetitivo.</text>
+</g>
+<g class="up" style="animation-delay:330ms">
+  <rect x="607.5" y="84.5" width="266.5" height="161" rx="18" fill="#fff" fill-opacity=".022" stroke="#fff" stroke-opacity=".06"/>
+  <circle cx="637.0" cy="118" r="21" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".1"/>
+  <g stroke="#F4F4F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M637.0 109L646.0 113.5L637.0 118L628.0 113.5Z"/><path d="M628.0 118L637.0 122.5L646.0 118"/><path d="M628.0 122.5L637.0 127L646.0 122.5"/></g>
+  <text x="629.0" y="178" class="d" font-size="18" font-weight="600" letter-spacing="-.3" fill="#F4F4F6">Sistemas</text>
+  <text x="629.0" y="203" class="d" font-size="14" fill="#7C7C88">Plataformas, APIs e</text>
+  <text x="629.0" y="223" class="d" font-size="14" fill="#7C7C88">integrações de ponta a ponta.</text>
+</g>
+<g class="up" style="animation-delay:420ms">
+  <rect x="889.0" y="84.5" width="266.5" height="161" rx="18" fill="#fff" fill-opacity=".022" stroke="#fff" stroke-opacity=".06"/>
+  <circle cx="918.5" cy="118" r="21" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".1"/>
+  <g stroke="#F4F4F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M909.5 109V127H927.5"/><path d="M913.0 122L917.5 117L921.0 120L926.5 113"/><path d="M923.0 113H926.5V116.5"/></g>
+  <text x="910.5" y="178" class="d" font-size="18" font-weight="600" letter-spacing="-.3" fill="#F4F4F6">Tecnologia p/ negócios</text>
+  <text x="910.5" y="203" class="d" font-size="14" fill="#7C7C88">Soluções medidas pelo</text>
+  <text x="910.5" y="223" class="d" font-size="14" fill="#7C7C88">impacto que geram.</text>
+</g>
+<path d="M44 266H1156" stroke="#fff" stroke-opacity=".06"/>
+<text x="44.0" y="303" class="m up" style="animation-delay:500ms" font-size="10.5" letter-spacing="1.2" fill="#4A4A55">LINGUAGENS</text><g class="up" style="animation-delay:500ms"><rect x="132.6" y="284.5" width="68.9" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="146.1" y="303.5" class="d" font-size="13" fill="#B9B9C3">Python</text></g><g class="up" style="animation-delay:535ms"><rect x="209.5" y="284.5" width="91.6" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="223.0" y="303.5" class="d" font-size="13" fill="#B9B9C3">TypeScript</text></g><g class="up" style="animation-delay:570ms"><rect x="309.1" y="284.5" width="91.6" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="322.6" y="303.5" class="d" font-size="13" fill="#B9B9C3">JavaScript</text></g><text x="430.1" y="303" class="m up" style="animation-delay:605ms" font-size="10.5" letter-spacing="1.2" fill="#4A4A55">IA &amp; DADOS</text><g class="up" style="animation-delay:605ms"><rect x="518.7" y="284.5" width="76.4" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="532.2" y="303.5" class="d" font-size="13" fill="#B9B9C3">PyTorch</text></g><g class="up" style="animation-delay:640ms"><rect x="603.0" y="284.5" width="98.6" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="616.5" y="303.5" class="d" font-size="13" fill="#B9B9C3">TensorFlow</text></g><g class="up" style="animation-delay:675ms"><rect x="709.6" y="284.5" width="99.4" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="723.1" y="303.5" class="d" font-size="13" fill="#B9B9C3">scikit-learn</text></g><g class="up" style="animation-delay:710ms"><rect x="817.0" y="284.5" width="72.5" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="830.5" y="303.5" class="d" font-size="13" fill="#B9B9C3">Pandas</text></g><text x="44.0" y="345" class="m up" style="animation-delay:745ms" font-size="10.5" letter-spacing="1.2" fill="#4A4A55">AUTOMAÇÃO</text><g class="up" style="animation-delay:745ms"><rect x="124.9" y="326.5" width="65.4" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="138.4" y="345.5" class="d" font-size="13" fill="#B9B9C3">UiPath</text></g><g class="up" style="animation-delay:780ms"><rect x="198.4" y="326.5" width="158.3" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="211.9" y="345.5" class="d" font-size="13" fill="#B9B9C3">Automation Anywhere</text></g><g class="up" style="animation-delay:815ms"><rect x="364.6" y="326.5" width="124.7" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="378.1" y="345.5" class="d" font-size="13" fill="#B9B9C3">Power Automate</text></g><text x="518.9" y="345" class="m up" style="animation-delay:850ms" font-size="10.5" letter-spacing="1.2" fill="#4A4A55">INFRA</text><g class="up" style="animation-delay:850ms"><rect x="569.4" y="326.5" width="68.9" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="582.9" y="345.5" class="d" font-size="13" fill="#B9B9C3">Docker</text></g><g class="up" style="animation-delay:885ms"><rect x="646.3" y="326.5" width="72.8" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="659.8" y="345.5" class="d" font-size="13" fill="#B9B9C3">Node.js</text></g><g class="up" style="animation-delay:920ms"><rect x="727.2" y="326.5" width="43.2" height="29" rx="14.5" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".1"/><text x="740.7" y="345.5" class="d" font-size="13" fill="#B9B9C3">Git</text></g></svg>
